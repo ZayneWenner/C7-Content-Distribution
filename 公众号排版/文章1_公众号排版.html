@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>31 个网页、15.4 万英文词：我把一门斯坦福 AI 编程课翻成了中文</title>
+</head>
+<body style="margin:0;padding:24px 18px;background:#FFFFFF;">
+<div id="wx" style="max-width:677px;margin:0 auto;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;word-break:break-word;">
+<h1 style="font-size:22px;font-weight:bold;color:#1A1A1A;line-height:1.45;margin:0 0 10px;">31 个网页、15.4 万英文词：我把一门斯坦福 AI 编程课翻成了中文</h1>
+<p style="font-size:13px;color:#6E6E6E;margin:0 0 26px;">贾静文 · 2025</p>
+<blockquote style="background:#F7F7F7;border-left:3px solid #C9C9C9;padding:12px 14px;margin:0 0 18px;color:#6E6E6E;font-size:14px;line-height:1.7;">目标读者：想系统学 AI 编程、但被英文资料卡住的大学生和转行者<br/>预计阅读：8 分钟</blockquote>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">先说结果</h3>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">我翻完的是 Stanford CS146S《The Modern Software》——一门讲 AI 辅助编程、代码审查、Agent 工程化的课。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">原始资料是一个 22 MB 的离线包：31 个阅读页 HTML、3 个案例 PDF，还有 1 份 14 页的 Vibe Coding Playbook。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">最后的产出：</p>
+<ul style="margin:0 0 18px;padding-left:22px;"><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;">31 个阅读页全部有中文对应页：27 页全文实译，4 页因源站正文拿不到，做成了说明页；</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;">3 个案例 PDF 全部译成中文 HTML；</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;">一份 60 多条术语表，作为全文译名的唯一基准；</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;">一条可以复跑的管线：换一门课，改术语表就能再跑一遍；</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;">一个双击就能打开的中文导航首页。</li></ul>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">按“含可提取文本的资料”算，覆盖率 100%；按全部文件算约 97%。我没有把 4 个拿不到正文的页面硬翻成 4 篇假文章——这件事后面会说。</p>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">为什么不能直接丢给翻译工具</h3>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">第一版我试过最省事的做法：整页丢进去，出来什么样就什么样。结果三个问题同时出现：</p>
+<ol style="margin:0 0 18px;padding-left:22px;"><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">代码块被翻坏。</strong> 变量名、命令、路径被“意译”成中文，复制下来跑不了。</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">术语到处漂。</strong> 同一页里 Context Engineering 一会儿叫“上下文工程”，一会儿叫“语境工程”，读者以为是两个东西。</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">链接和结构丢了。</strong> 译文变成一大段纯文本，原文的分级标题、代码块、外链全没了。</li></ol>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">机器翻译能翻“句子”，翻不了“一份可以照着学的资料”。所以我把任务拆成了五步。</p>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">五步：把翻译变成一条管线</h3>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">第 1 步：先划范围，别一上来就翻。</strong></p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">我把“这门课”定义成 31 个阅读页 + 3 个案例 PDF。Playbook 是纯图片 PDF，单独标成缺口，不混进主线。范围定清楚的好处是：验收时能算覆盖率，而不是凭感觉说“差不多翻完了”。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">第 2 步：保结构抽取。</strong></p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">写了一个 <code style="background:#F2F2F2;padding:1px 5px;border-radius:3px;font-size:14px;color:#1A1A1A;">pipeline.py</code>，先把每个 HTML 抽成结构化分段：标题、正文、代码、列表、链接各自带标记，输出 <code style="background:#F2F2F2;padding:1px 5px;border-radius:3px;font-size:14px;color:#1A1A1A;">segments/</code> 和 <code style="background:#F2F2F2;padding:1px 5px;border-radius:3px;font-size:14px;color:#1A1A1A;">manifest.csv</code>。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">这一步看起来像“准备工作”，其实是整个项目最值钱的部分。有了结构化中间文件，翻译时才能做到：只翻正文，代码和链接原样保留。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">第 3 步：术语表前置。</strong></p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">在翻正文之前，先定 60 多条术语：Vibe Coding → 氛围编程；Context Engineering → 上下文工程；MCP → 模型上下文协议（MCP）；工具名、公司名、产品名（Claude Code、Codex、Devin、Anthropic、OWASP）一律保留英文。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">规则只有一句：术语表是唯一基准，任何一页都不许自己发明译法。术语表前置，是这次最有效的决定。31 页如果各翻各的，最后一定要花更多时间统一。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">第 4 步：并行翻译，然后被限流打回来。</strong></p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">我开了 9 个子代理并行翻。前 28 页很顺，收尾时后端开始 502 抖动，接着触发 429 频率限制，剩下 3 页卡住。最后的处理不漂亮但有效：降级成主代理直译，一页一页补完。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">教训：并行不是越多越好。并发数要跟平台配额匹配，并且一开始就要写好“限流了怎么退”的预案，而不是等 429 出现再想。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">第 5 步：QC 出报告，而不是“我觉得翻完了”。</strong></p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><code style="background:#F2F2F2;padding:1px 5px;border-radius:3px;font-size:14px;color:#1A1A1A;">pipeline.py qc</code> 自动生成三件事：覆盖率（多少页有对应中文页）、术语一致性（同一术语是否全文统一）、漏译抽检（随机段落里英文残留密度）。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">报告里有一条我特意保留：QC 的告警大多是“刻意保留的英文专有名词”。如果不写清楚，下一个人会以为是漏译。</p>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">三个我没绕过去的坑</h3>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">坑 1：4 个页面，源站正文就是拿不到。</strong> 1 页被 Medium 挡住自动抓取；1 页源文件本身是空的，只有占位；1 页托管在 Notion，需要 JS 渲染，只拿到加载骨架；1 页需要访问码，只拿到站点入口。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">我的处理是：做成说明页，写清“这一页为什么没有正文”，不编内容。这四页会让“页级覆盖率”看起来不完美，但它们是真话。把标题翻译一遍、正文用 AI 编一段，覆盖率会变好看，资料包会变成废纸。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">坑 2：14 页的 Playbook 是图片型 PDF。</strong> 文本层是空的，抽取出来 0 个词。要么 OCR，要么承认没做。我选了后者：保留原始 PDF，在 README 里明确写“已知缺口”。这不是流程失败，是源材料本身没有文本层。把“没做”写清楚，比假装做了有价值。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;"><strong style="color:#1A1A1A;">坑 3：并行子代理的限流。</strong> 9 个并发撞上 429。真正的问题不是限流本身，是我没有提前设计降级路径。后来补的方案是：每批不超过 4 个、指数退避重试、失败页汇总给主代理兜底。</p>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">最后拿到的东西</h3>
+<table style="width:100%;border-collapse:collapse;font-size:14px;margin:0 0 20px;"><thead><tr><th style="background:#F2F2F2;border:1px solid #E0E0E0;padding:8px 10px;font-weight:bold;color:#1A1A1A;text-align:left;">产物</th><th style="background:#F2F2F2;border:1px solid #E0E0E0;padding:8px 10px;font-weight:bold;color:#1A1A1A;text-align:left;">数量/状态</th></tr></thead><tbody><tr><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">中文阅读页</td><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">31 页（27 全文 + 4 说明页）</td></tr><tr><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">案例 PDF 译文</td><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">3 份（Google AutoCommenter、Anthropic 内部用例、OpenAI Codex 用例）</td></tr><tr><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">术语表</td><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">60+ 条</td></tr><tr><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">可复跑管线</td><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;"><code style="background:#F2F2F2;padding:1px 5px;border-radius:3px;font-size:14px;color:#1A1A1A;">pipeline.py</code>：extract / glossary / qc</td></tr><tr><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">质检报告</td><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">覆盖率 + 术语一致性 + 漏译抽检</td></tr><tr><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;">中文导航首页</td><td style="border:1px solid #E0E0E0;padding:8px 10px;color:#3E3E3E;line-height:1.6;"><code style="background:#F2F2F2;padding:1px 5px;border-radius:3px;font-size:14px;color:#1A1A1A;">index.html</code>，离线可开</td></tr></tbody></table>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">整个资料包 130 个文件，按主题分组，双击首页就能读。</p>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">如果你也想翻一门课，照着这四步做</h3>
+<ol style="margin:0 0 18px;padding-left:22px;"><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">先定范围和验收口径</strong>：哪些算“主体”，哪些算“补充”，覆盖率怎么算。</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">先抽结构再翻译</strong>：代码、链接、标题必须能被原样保留。</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">术语表先行</strong>：没有术语表，翻到第 10 页就会开始漂。</li><li style="margin:0 0 8px;font-size:16px;line-height:1.75;color:#3E3E3E;"><strong style="color:#1A1A1A;">QC 必须能量化</strong>：覆盖率、术语一致性、漏译密度，三项都要有数字。</li></ol>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">再加一条：拿不到的内容，写清楚拿不到，不要补写。读者可以接受 97%，不能接受被编出来的 3%。</p>
+<h3 style="font-size:19px;font-weight:bold;color:#1A1A1A;line-height:1.5;margin:34px 0 16px;padding-left:10px;border-left:4px solid #07C160;">最后一句</h3>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">这次做完我最大的感受是：AI 把“翻译”这件事的成本压得很低，但把“判断哪里能信、哪里不能信”的成本抬高了。</p>
+<p style="margin:0 0 18px;font-size:16px;line-height:1.75;color:#3E3E3E;letter-spacing:0.4px;">翻得快不难，难的是翻完之后，你敢不敢把自己没做到的部分也写进 README。</p>
+<blockquote style="background:#F7F7F7;border-left:3px solid #C9C9C9;padding:12px 14px;margin:0 0 18px;color:#6E6E6E;font-size:14px;line-height:1.7;">你手里有没有一门“很想学、但只有英文”的课？如果有，你会先翻哪一部分？欢迎在留言区告诉我。</blockquote>
+<hr style="border:none;border-top:1px solid #E8E8E8;margin:30px 0;" />
+</div>
+<!-- 用法：浏览器打开本文件 → Ctrl+A 全选 → Ctrl+C → 公众号编辑器 Ctrl+V，格式随粘贴保留 -->
+</body>
+</html>
